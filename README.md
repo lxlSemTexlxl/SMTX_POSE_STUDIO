@@ -1,0 +1,1 @@
+# SMTX_POSE_STUDIO
